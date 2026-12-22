@@ -47,7 +47,7 @@ Colores, posición de las flores, viento y tiempos están en [`assets/js/config.
 index.html
 assets/
   css/styles.css
-  img/               icono y vista previa
+  img/               iconos y vista previa
   js/
     main.js          bucle, controles y teclado
     config.js        ajustes
@@ -63,3 +63,5 @@ tools/server.js      servidor local
 ## Créditos
 
 Adaptación web de [ASCII Lily Bloom](https://github.com/lumeirene/ascii-lily-bloom), creado en Python por [@lumeirene](https://github.com/lumeirene). Licencia [MIT](LICENSE).
+
+Icono: ilustración de valecroc0. No está cubierta por la licencia MIT de este proyecto.
