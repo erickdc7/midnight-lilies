@@ -1,0 +1,13 @@
+{
+  "name": "midnight-lilies",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Un ramo de lirios que crece, florece y se mece, dibujado con puntos braille en el navegador.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
